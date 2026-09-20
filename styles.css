@@ -17,3 +17,46 @@
 @media print{.nav-shell,.back-link,.next-project,.pill,.hero-note{display:none}.section{padding:30px 0}.project-grid{grid-template-columns:repeat(2,1fr)}.project-card:nth-child(even){padding-top:0}body{background:white}.chart,.decision,.phone{break-inside:avoid}.contact{color:#0a3323;background:white}}
 
 .data-table caption{display:table-caption;caption-side:top;text-align:left;padding:0 0 14px;margin:0}
+
+/* 요청한 서체: 본문은 본고딕, 표지와 섹션 제목은 강원교육튼튼체입니다. */
+@font-face{font-family:'Portfolio Body';src:url('assets/fonts/SourceHanSansKR-VF.otf') format('opentype');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:'Portfolio Heading';src:url('assets/fonts/GangwonEduPower.otf') format('opentype');font-style:normal;font-weight:400;font-display:swap}
+:root{font-family:'Portfolio Body','본고딕 KR VF',sans-serif}
+h1,h2,.section-heading h2,.detail-header h1,.capabilities>h3,.more-projects>h3{font-family:'Portfolio Heading','강원교육튼튼',sans-serif;font-weight:400;letter-spacing:-.035em}
+.detail-header h1:focus{outline:none}
+.attendance-flow span{font-size:1rem;line-height:1.35}
+
+/* 대표 프로젝트 두 개와 추가 프로젝트 링크만 홈에서 보여줍니다. */
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw;max-width:1180px;margin:auto}
+.project-grid .project-card:nth-child(even){padding-top:70px}
+.phone{min-height:610px}
+.hero-description{max-width:24ch}
+.capabilities{margin-top:100px;border-top:1px solid #83995880;padding-top:45px}
+.capabilities>h3{font-size:1.35rem;margin:0 0 35px}
+.capability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.capability-grid article{background:#eeeddb;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:18px}
+.capability-grid article>span{font-size:.45rem;color:#667a4a}
+.capability-grid h4{font-size:.86rem;line-height:1.35;margin:0}
+.capability-grid p{font-size:.68rem;line-height:1.55;margin:0}
+.capability-grid a{font-size:.5rem;margin-top:auto;border-top:1px solid #83995880;padding-top:17px}
+.more-projects{margin-top:90px;padding-top:40px;border-top:1px solid #83995880}
+.more-projects>h3{font-size:1.35rem;margin:0 0 25px}
+.more-projects>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.more-projects a{display:flex;justify-content:space-between;gap:20px;border:1px solid #83995880;border-radius:18px;padding:20px;font-size:.66rem}
+.contact-statement{max-width:34ch;margin:0 0 32px;color:#dce4c9}
+
+/* 상세 화면의 근거 숫자는 본문과 분리해 짧게 읽히도록 합니다. */
+.survey-panel{margin-top:55px;padding:34px;border:1px solid #83995880;border-radius:24px;background:#f0efd9}
+.survey-panel h3{margin:0 0 24px}
+.survey-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.survey-item{border-top:1px solid #83995880;padding-top:15px;display:flex;flex-direction:column;gap:7px}
+.survey-item strong{font-size:1.35rem;color:var(--teal)}
+.survey-item span{font-size:.58rem}
+.survey-panel .fineprint{margin-top:22px}
+.photo-panel{margin:28px 0 34px;padding:28px;border:1px solid #83995880;border-radius:24px;background:#f0efd9}
+.photo-panel h3{margin:0 0 20px}
+.photo-panel .data-table{margin-top:0}
+.photo-panel .chart-note{margin-bottom:0}
+
+@media(max-width:1100px){.capability-grid{grid-template-columns:1fr}.project-grid{max-width:850px}.phone{min-height:550px}}
+@media(max-width:767px){.project-grid{grid-template-columns:1fr;max-width:420px}.project-grid .project-card:nth-child(even){padding-top:0}.phone{min-height:0}.capabilities{margin-top:65px}.capability-grid article{padding:24px}.capability-grid p{font-size:.78rem}.more-projects>div{grid-template-columns:1fr}.more-projects a{font-size:.7rem}.survey-panel{padding:22px}.survey-grid{grid-template-columns:1fr}.survey-item{flex-direction:row;align-items:baseline;gap:15px}.survey-item strong{min-width:100px}.attendance-flow span{font-size:1rem}}

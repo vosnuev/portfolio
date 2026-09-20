@@ -1,0 +1,9 @@
+Source Han Sans KR Variable (본문: 본고딕)
+Copyright Adobe. SIL Open Font License 1.1.
+License: SourceHanSans-LICENSE.txt
+Source: https://github.com/adobe-fonts/source-han-sans
+
+강원교육튼튼체 (표지·섹션 제목)
+제작: 강원특별자치도교육청
+공식 사용 안내: https://law.gwe.go.kr/main/content.do?key=bTIzMDcyMTEyMDc3MTU%3D
+교육청은 웹·모바일 등에서 무료 사용을 허용하며 출처 표기를 권장합니다.

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="3764" viewBox="0 0 1440 3764"><title>parking — 전하영 포트폴리오 편집 화면</title><desc>텍스트, 카드, 차트, 배경은 개별 SVG 객체입니다. 사진만 원본 이미지로 포함했습니다.</desc><defs></defs><rect width="1440" height="3764" fill="#f7f4d5"/><g id="navigation"><rect x="488.41" y="28" width="463.19" height="65" rx="32.50" fill="rgb(10, 51, 35)"/>
+<text x="518.41" y="70.37" fill="rgb(247, 244, 213)" font-family="Geist" font-size="26.67" font-weight="700" letter-spacing="-2.13" xml:space="preserve">HY</text>
+<text x="549.67" y="70.37" fill="rgb(131, 153, 88)" font-family="Geist" font-size="26.67" font-weight="700" letter-spacing="-2.13" xml:space="preserve">／</text>
+<text x="640.61" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">Projects</text>
+<text x="710.67" y="67.06" fill="rgb(209, 217, 172)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">02</text>
+<text x="761.75" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">About</text>
+<text x="844.56" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">Contact</text>
+<text x="912.25" y="67.06" fill="rgb(209, 217, 172)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">↗</text></g>
+<g id="project-view"><text x="72" y="192.90" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="20" font-weight="400" letter-spacing="0" xml:space="preserve">← 프로젝트 목록으로</text>
+<rect x="72" y="260" width="235.14" height="37" rx="18.50" fill="rgba(10, 51, 35, 0.06)"/>
+<text x="84" y="284.42" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="2.08" xml:space="preserve">01 · DATA COLLECTION</text>
+<text x="72" y="383.88" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="60.48" font-weight="400" letter-spacing="-2.12" xml:space="preserve">주차장 검색·수급 분석</text>
+<text x="72" y="475.47" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">동명이인 주차장에 다른 리뷰가 붙는 문제를 주소 대조로 해결했습니다.</text>
+<rect x="72" y="524.95" width="82.94" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="87" y="549.37" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">Python</text>
+<rect x="164.94" y="524.95" width="99.88" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="179.94" y="549.37" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">Selenium</text>
+<rect x="274.81" y="524.95" width="61.52" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="289.81" y="549.37" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">SQL</text>
+<line x1="72" y1="601.95" x2="1368" y2="601.95" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/><line x1="72" y1="706.94" x2="1368" y2="706.94" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="72" y="649.13" fill="rgb(10, 51, 35)" font-family="Geist" font-size="14" font-weight="500" letter-spacing="1.40" xml:space="preserve">MY</text>
+<text x="72" y="667.13" fill="rgb(10, 51, 35)" font-family="Geist" font-size="14" font-weight="500" letter-spacing="1.40" xml:space="preserve">CONTRIBUTION</text>
+<text x="232" y="665.79" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">네이버 크롤러, 주소 정규화·대조, 수집 데이터 모델·SQL과 수집 실패 처리.</text>
+<text x="72" y="847.12" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">01 / 해결할 문제</text>
+<text x="72" y="934.01" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">처음 기획한 실시간 빈자리 안내에 필요한 점유 데이터가 없었습니다. 이름으로 수집한 리뷰는</text>
+<text x="72" y="988.99" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">같은 이름의 다른 주차장과 연결되기도 했습니다.</text>
+<text x="72" y="1145.32" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">02 / 판단의 근거와 선택</text>
+<rect x="72" y="1193.38" width="1296" height="283.47" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="1243.42" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 01</text>
+<text x="107" y="1304.94" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">데이터가 지원하는 범위로 기획 조정</text>
+<text x="107" y="1370.71" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">공공 표준데이터 34개 항목에 실시간 점유 정보가 없음을 확인했습니다. 빈자리 예측</text>
+<text x="107" y="1425.69" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">범위를 줄이고 운영 종료까지 남은 시간을 계산하는 방향으로 조정했습니다.</text>
+<rect x="72" y="1511.84" width="1296" height="283.47" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="1561.89" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 02</text>
+<text x="107" y="1623.41" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">이름 검색 뒤 주소로 동일 장소 확인</text>
+<text x="107" y="1689.18" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">광역시 표기를 통일하고 도로명·지번의 문자열과 번지수를 대조했습니다. 주소가 맞는</text>
+<text x="107" y="1744.16" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">대상만 수집하고, 끝내 매칭되지 않는 대상은 기록 후 건너뛰었습니다.</text>
+<rect x="72" y="1830.31" width="1296" height="283.47" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="1880.36" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 03</text>
+<text x="107" y="1941.88" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">수급 수치에 실제 이용 경험을 보완</text>
+<text x="107" y="2007.65" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">주차 면수만으로 설명하기 어려운 현장 불편을 리뷰로 보완하고자 했습니다. 수집 결과의</text>
+<text x="107" y="2062.63" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">DB 모델과 SQL을 정리해 검색 데이터와 연결했습니다.</text>
+<text x="72" y="2253.96" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">03 / 구현 흐름</text>
+<rect x="72" y="2302.02" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="97" y="2354.27" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">공공 주차장 데</text>
+<text x="97" y="2391.77" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">이터</text>
+<text x="295.53" y="2376.85" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="343.86" y="2302.02" width="208.55" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="368.86" y="2354.27" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">네이버 장소 검</text>
+<text x="368.86" y="2391.77" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">색</text>
+<text x="567.41" y="2376.85" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="615.73" y="2302.02" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="640.73" y="2354.27" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">주소 정규화·</text>
+<text x="640.73" y="2391.77" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">번지 대조</text>
+<text x="839.27" y="2376.85" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="887.59" y="2302.02" width="208.55" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="912.59" y="2354.27" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">일치 리뷰 수집</text>
+<text x="912.59" y="2391.77" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">· DB</text>
+<text x="1111.14" y="2376.85" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="1159.47" y="2302.02" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="1184.47" y="2354.27" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">검색·지역 수</text>
+<text x="1184.47" y="2391.77" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">급 분석</text>
+<text x="72" y="2440.58" fill="rgb(97, 112, 82)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">담당 기능 중심으로 간소화한 흐름입니다. 전체 서비스 아키텍처와는 범위를 구분합니다.</text>
+<text x="72" y="2586.92" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">04 / 결과와 검증</text>
+<text x="72" y="2673.80" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">주소 정규화와 번지수 대조를 포함한 수집 로직, 저장 모델·SQL을 구현했습니다. 데이터의</text>
+<text x="72" y="2728.79" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">제약을 확인한 뒤 제공 가능한 기능으로 범위를 정리했습니다.</text>
+<text x="72" y="2885.12" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">05 / 한계와 다음 개선</text>
+<text x="72" y="2972.01" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">실시간 빈자리 정보는 제공하지 못합니다. 주소 매칭의 정량 정확도와 다양한 주소 예외에 대한</text>
+<text x="72" y="3026.99" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">평가는 추가로 필요합니다.</text>
+<text x="72" y="3115.30" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">정식 주소 식별자와 좌표를 결합하고, 오매칭 사례를 모은 평가셋으로 정밀도·누락률을</text>
+<text x="72" y="3170.29" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">측정하겠습니다.</text>
+<text x="72" y="3326.62" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">코드와 평가 근거</text>
+<rect x="72" y="3374.67" width="195.27" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="95" y="3411.08" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">프로젝트 저장소 ↗</text>
+<rect x="283.27" y="3374.67" width="200.48" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="306.27" y="3411.08" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">데이터 수집 코드 ↗</text>
+<rect x="72" y="3513.67" width="1296" height="120" rx="25" fill="rgb(10, 51, 35)"/>
+<text x="110" y="3584.77" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="30" font-weight="400" letter-spacing="0" xml:space="preserve">대표 프로젝트 · COZY</text>
+<text x="1300" y="3584.77" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="30" font-weight="400" letter-spacing="0" xml:space="preserve">↗</text></g></svg>

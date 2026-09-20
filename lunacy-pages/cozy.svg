@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="5836" viewBox="0 0 1440 5836"><title>cozy — 전하영 포트폴리오 편집 화면</title><desc>텍스트, 카드, 차트, 배경은 개별 SVG 객체입니다. 사진만 원본 이미지로 포함했습니다.</desc><defs></defs><rect width="1440" height="5836" fill="#f7f4d5"/><g id="navigation"><rect x="488.41" y="28" width="463.19" height="65" rx="32.50" fill="rgb(10, 51, 35)"/>
+<text x="518.41" y="70.37" fill="rgb(247, 244, 213)" font-family="Geist" font-size="26.67" font-weight="700" letter-spacing="-2.13" xml:space="preserve">HY</text>
+<text x="549.67" y="70.37" fill="rgb(131, 153, 88)" font-family="Geist" font-size="26.67" font-weight="700" letter-spacing="-2.13" xml:space="preserve">／</text>
+<text x="640.61" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">Projects</text>
+<text x="710.67" y="67.06" fill="rgb(209, 217, 172)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">02</text>
+<text x="761.75" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">About</text>
+<text x="844.56" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">Contact</text>
+<text x="912.25" y="67.06" fill="rgb(209, 217, 172)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">↗</text></g>
+<g id="project-view"><text x="72" y="192.90" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="20" font-weight="400" letter-spacing="0" xml:space="preserve">← 프로젝트 목록으로</text>
+<rect x="72" y="260" width="292.48" height="37" rx="18.50" fill="rgba(10, 51, 35, 0.06)"/>
+<text x="84" y="284.42" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="2.08" xml:space="preserve">FINAL · AI FASHION SERVICE</text>
+<text x="72" y="383.88" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="60.48" font-weight="400" letter-spacing="-2.12" xml:space="preserve">COZY</text>
+<text x="72" y="475.47" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">101명 설문으로 기능 범위를 좁히고, 신체치수 추정의 기준을 바로잡아 실제</text>
+<text x="72" y="530.46" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">사용 흐름에 연결했습니다.</text>
+<rect x="72" y="579.94" width="82.94" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="87" y="604.36" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">Python</text>
+<rect x="164.94" y="579.94" width="82.48" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="179.94" y="604.36" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">Django</text>
+<rect x="257.42" y="579.94" width="125.81" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="272.42" y="604.36" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">React Native</text>
+<line x1="72" y1="656.94" x2="1368" y2="656.94" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/><line x1="72" y1="816.91" x2="1368" y2="816.91" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="72" y="704.12" fill="rgb(10, 51, 35)" font-family="Geist" font-size="14" font-weight="500" letter-spacing="1.40" xml:space="preserve">MY</text>
+<text x="72" y="722.12" fill="rgb(10, 51, 35)" font-family="Geist" font-size="14" font-weight="500" letter-spacing="1.40" xml:space="preserve">CONTRIBUTION</text>
+<text x="232" y="720.77" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">신체치수 추정·추론 API, 공유 옷장 도메인과 모바일 연동. 기존 입력·사진 업로드</text>
+<text x="232" y="775.76" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">구조를 이어받아 구현했습니다.</text>
+<text x="72" y="957.09" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">01 / 해결할 문제</text>
+<text x="72" y="1043.97" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">온라인 의류 선택에서 자신의 상세 치수를 모르는 사용자가 많았습니다. 키·몸무게나 사진으로</text>
+<text x="72" y="1098.96" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">치수를 추정하더라도 측정 부위의 정의가 다르면 추천에 쓰기 어렵습니다.</text>
+<rect x="72" y="1170.11" width="1296" height="389.55" rx="24" fill="rgb(240, 239, 217)"/><rect x="72.50" y="1170.61" width="1295" height="388.55" rx="23.50" fill="none" stroke="rgba(131, 153, 88, 0.5)" stroke-width="1"/>
+<rect x="107" y="1220.11" width="172.39" height="37" rx="18.50" fill="rgba(10, 51, 35, 0.06)"/>
+<text x="119" y="1244.53" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="2.08" xml:space="preserve">사용자 설문 · 101명</text>
+<text x="107" y="1318.68" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">기능 범위를 정할 때 본 응답</text>
+<line x1="107" y1="1354.61" x2="505" y2="1354.61" stroke="rgba(131, 153, 88, 0.5)" stroke-width="1"/>
+<text x="107" y="1419.76" fill="rgb(16, 86, 102)" font-family="Source Han Sans KR VF" font-size="45" font-weight="700" letter-spacing="0" xml:space="preserve">94%</text>
+<text x="107" y="1463.76" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="19.33" font-weight="400" letter-spacing="0" xml:space="preserve">옷장 기능 희망</text>
+<line x1="521" y1="1354.61" x2="919" y2="1354.61" stroke="rgba(131, 153, 88, 0.5)" stroke-width="1"/>
+<text x="521" y="1419.76" fill="rgb(16, 86, 102)" font-family="Source Han Sans KR VF" font-size="45" font-weight="700" letter-spacing="0" xml:space="preserve">85%</text>
+<text x="521" y="1463.76" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="19.33" font-weight="400" letter-spacing="0" xml:space="preserve">날씨·TPO 영향</text>
+<line x1="935" y1="1354.61" x2="1333" y2="1354.61" stroke="rgba(131, 153, 88, 0.5)" stroke-width="1"/>
+<text x="935" y="1419.76" fill="rgb(16, 86, 102)" font-family="Source Han Sans KR VF" font-size="45" font-weight="700" letter-spacing="0" xml:space="preserve">85%</text>
+<text x="935" y="1463.76" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="19.33" font-weight="400" letter-spacing="0" xml:space="preserve">체형 추천 희망</text>
+<text x="107" y="1506.17" fill="rgb(97, 112, 82)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">발표 자료의 설문 요약. 각 비율은 서로 다른 문항을 뜻하며, 동일한 선호 순위로 해석하지 않습니다.</text>
+<text x="72" y="1699.84" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">02 / 판단의 근거와 선택</text>
+<rect x="72" y="1747.89" width="1296" height="393.44" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="1797.94" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 01</text>
+<text x="107" y="1859.46" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">설문을 기능 범위로 바꾸기</text>
+<text x="107" y="1925.22" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">101명 설문에서 옷장 기능 희망 94%, 날씨·TPO의 선택 영향 85%, 체형 추천 희망 85%</text>
+<text x="107" y="1980.21" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">를 확인했습니다. 상세 치수를 모르는 진입 장벽을 낮추려 키·몸무게 기반 추정을 먼저</text>
+<text x="107" y="2035.19" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">두고, 사진 입력은 선택 경로로 검토했습니다. 데이터·API 비용과 구현 일정도 함께</text>
+<text x="107" y="2090.18" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">봤습니다.</text>
+<rect x="72" y="2176.33" width="1296" height="338.45" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="2226.38" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 02</text>
+<text x="107" y="2287.89" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">모델보다 먼저 측정 정의 확인</text>
+<text x="107" y="2353.66" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">기존 예측은 실제 길이보다 한쪽으로 크게 치우쳤습니다. 랜드마크가 서비스에서 쓰려는</text>
+<text x="107" y="2408.65" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">다리 길이와 달랐습니다. 동일 4,485행의 정답 기준으로 비교하고, 길이 정의를 교정한 뒤</text>
+<text x="107" y="2463.63" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">모델을 분리해 재학습했습니다.</text>
+<rect x="72" y="2549.78" width="1296" height="338.45" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="2599.83" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 03</text>
+<text x="107" y="2661.35" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">사진과 공유 상태는 실패 조건까지 보기</text>
+<text x="107" y="2727.11" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">143명 비교에서 사진은 가슴·허리 오차를 줄였지만 다른 5개 부위는 악화했습니다.</text>
+<text x="107" y="2782.10" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">공유옷장에서는 비동기 업로드 사이 공유방 상태가 사라지는 문제를 DB 예약 상태로</text>
+<text x="107" y="2837.08" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">다뤘고, 멤버십·역할에 따라 접근을 제한했습니다.</text>
+<text x="72" y="3028.42" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">03 / 구현 흐름</text>
+<rect x="72" y="3076.47" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="97" y="3128.72" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">키·몸무게 / 선</text>
+<text x="97" y="3166.22" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">택 사진</text>
+<text x="295.53" y="3151.30" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="343.86" y="3076.47" width="208.55" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="368.86" y="3128.72" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">Django 추론</text>
+<text x="368.86" y="3166.22" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">API</text>
+<text x="567.41" y="3151.30" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="615.73" y="3076.47" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="640.73" y="3128.72" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">치수·체형 추</text>
+<text x="640.73" y="3166.22" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">정</text>
+<text x="839.27" y="3151.30" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="887.59" y="3076.47" width="208.55" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="912.59" y="3128.72" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">결과·실패 상</text>
+<text x="912.59" y="3166.22" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">태 저장</text>
+<text x="1111.14" y="3151.30" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="1159.47" y="3076.47" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="1184.47" y="3128.72" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">모바일 프로필</text>
+<text x="1184.47" y="3166.22" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">·추천</text>
+<text x="72" y="3215.03" fill="rgb(97, 112, 82)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">담당 기능 중심으로 간소화한 흐름입니다. 전체 서비스 아키텍처와는 범위를 구분합니다.</text>
+<text x="72" y="3361.37" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">04 / 결과와 검증</text>
+<rect x="72" y="3409.42" width="1296" height="700.89" rx="30" fill="rgb(220, 225, 189)"/>
+<rect x="80" y="3417.42" width="1280" height="684.89" rx="23" fill="rgb(255, 254, 240)"/>
+<text x="118" y="3492.99" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">다리 길이 오차 비교</text>
+<text x="118" y="3576.56" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="23.33" font-weight="400" letter-spacing="0" xml:space="preserve">기존 대체 정의</text>
+<text x="1146.11" y="3573.72" fill="rgb(16, 86, 102)" font-family="Geist" font-size="40" font-weight="600" letter-spacing="0" xml:space="preserve">11.613 cm</text>
+<rect x="118" y="3596.92" width="1204" height="25" rx="6" fill="rgb(229, 232, 208)"/>
+<rect x="118" y="3596.92" width="1204" height="25" rx="6" fill="rgb(131, 153, 88)"/>
+<text x="118" y="3693.56" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="23.33" font-weight="400" letter-spacing="0" xml:space="preserve">정의 교정·재학습</text>
+<text x="1155.55" y="3690.72" fill="rgb(16, 86, 102)" font-family="Geist" font-size="40" font-weight="600" letter-spacing="0" xml:space="preserve">1.537 cm</text>
+<rect x="118" y="3713.92" width="1204" height="25" rx="6" fill="rgb(229, 232, 208)"/>
+<rect x="118" y="3713.92" width="159.34" height="25" rx="6" fill="rgb(10, 51, 35)"/>
+<text x="118" y="3791.44" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">낮을수록 좋음 · 동일 4,485행·정확 정의 정답 기준. 기존 181명 모델과 exact-v2 교차검증 결과 비교.</text>
+<text x="118" y="3840.16" fill="rgb(97, 112, 82)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">비교 수치</text>
+<line x1="118" y1="3927.81" x2="802.92" y2="3927.81" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="130" y="3901.83" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="600" letter-spacing="0" xml:space="preserve">비교 항목</text>
+<line x1="802.92" y1="3927.81" x2="1322" y2="3927.81" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1196.31" y="3901.83" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="600" letter-spacing="0" xml:space="preserve">측정값 (cm)</text>
+<line x1="118" y1="3995.81" x2="802.92" y2="3995.81" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="130" y="3969.83" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">기존 대체 정의</text>
+<line x1="802.92" y1="3995.81" x2="1322" y2="3995.81" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1243.86" y="3969.83" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">11.613</text>
+<line x1="118" y1="4063.81" x2="802.92" y2="4063.81" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="130" y="4037.83" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">정의 교정·재학습</text>
+<line x1="802.92" y1="4063.81" x2="1322" y2="4063.81" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1255.88" y="4037.83" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">1.537</text>
+<rect x="72" y="4138.31" width="1296" height="424.84" rx="24" fill="rgb(240, 239, 217)"/><rect x="72.50" y="4138.81" width="1295" height="423.84" rx="23.50" fill="none" stroke="rgba(131, 153, 88, 0.5)" stroke-width="1"/>
+<text x="101" y="4204.88" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">사진 입력을 선택으로 둔 이유 · 143명</text>
+<line x1="101" y1="4304.31" x2="352.70" y2="4304.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="113" y="4278.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="600" letter-spacing="0" xml:space="preserve">부위</text>
+<line x1="352.70" y1="4304.31" x2="884.58" y2="4304.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="364.70" y="4278.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="600" letter-spacing="0" xml:space="preserve">무사진 MAE</text>
+<line x1="884.58" y1="4304.31" x2="1339" y2="4304.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1236" y="4278.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="600" letter-spacing="0" xml:space="preserve">사진 MAE</text>
+<line x1="101" y1="4372.31" x2="352.70" y2="4372.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="113" y="4346.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">가슴</text>
+<line x1="352.70" y1="4372.31" x2="884.58" y2="4372.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="364.70" y="4346.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">4.755 cm</text>
+<line x1="884.58" y1="4372.31" x2="1339" y2="4372.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1235.72" y="4346.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">3.532 cm</text>
+<line x1="101" y1="4440.31" x2="352.70" y2="4440.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="113" y="4414.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">허리</text>
+<line x1="352.70" y1="4440.31" x2="884.58" y2="4440.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="364.70" y="4414.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">4.117 cm</text>
+<line x1="884.58" y1="4440.31" x2="1339" y2="4440.31" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1235.72" y="4414.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">3.187 cm</text>
+<text x="101" y="4489.33" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">MAE(cm), 낮을수록 좋음. 사진은 위 두 부위를 개선했지만 엉덩이·허벅지·종아리·팔뚝·어깨의 오차는 늘었습니다. 부위별 하이브리드는</text>
+<text x="101" y="4524" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">아직 적용하지 않았습니다.</text>
+<text x="72" y="4635.99" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">동일 4,485행에서 다리 길이 MAE가 11.613→1.537cm로 바뀌었습니다. 측정 정의 교정과</text>
+<text x="72" y="4690.97" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">재학습을 함께 반영한 결과입니다. 추론 실패 사유·지연 상태 처리와 공유방·멤버·아이템</text>
+<text x="72" y="4745.96" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">API도 모바일 흐름에 연결했습니다.</text>
+<text x="72" y="4902.29" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">05 / 한계와 다음 개선</text>
+<text x="72" y="4989.18" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">사진의 효과는 부위마다 달랐고, 추천 만족도는 측정하지 않았습니다. 현재 코드에서는 새</text>
+<text x="72" y="5044.16" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">추정값이 직접 입력한 치수를 덮을 수 있습니다.</text>
+<text x="72" y="5132.47" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">직접 입력값을 우선 보존하고, 사람 단위로 분리한 평가에서 부위별 사진 채택 기준을</text>
+<text x="72" y="5187.46" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">검증하겠습니다. 추천에는 사람의 관련도 라벨을 붙여 NDCG@K와 사용자 평가를 따로</text>
+<text x="72" y="5242.44" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">보겠습니다.</text>
+<text x="72" y="5398.77" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">코드와 평가 근거</text>
+<rect x="72" y="5446.83" width="195.27" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="95" y="5483.23" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">프로젝트 저장소 ↗</text>
+<rect x="283.27" y="5446.83" width="183.31" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="306.27" y="5483.23" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">길이 비교 원본 ↗</text>
+<rect x="482.58" y="5446.83" width="183.31" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="505.58" y="5483.23" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">사진 입력 비교 ↗</text>
+<rect x="681.89" y="5446.83" width="143.77" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="704.89" y="5483.23" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">추론 구현 ↗</text>
+<rect x="72" y="5585.83" width="1296" height="120" rx="25" fill="rgb(10, 51, 35)"/>
+<text x="110" y="5656.93" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="30" font-weight="400" letter-spacing="0" xml:space="preserve">대표 프로젝트 · 옆집손주</text>
+<text x="1300" y="5656.93" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="30" font-weight="400" letter-spacing="0" xml:space="preserve">↗</text></g></svg>

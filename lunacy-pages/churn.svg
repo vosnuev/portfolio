@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="4836" viewBox="0 0 1440 4836"><title>churn — 전하영 포트폴리오 편집 화면</title><desc>텍스트, 카드, 차트, 배경은 개별 SVG 객체입니다. 사진만 원본 이미지로 포함했습니다.</desc><defs></defs><rect width="1440" height="4836" fill="#f7f4d5"/><g id="navigation"><rect x="488.41" y="28" width="463.19" height="65" rx="32.50" fill="rgb(10, 51, 35)"/>
+<text x="518.41" y="70.37" fill="rgb(247, 244, 213)" font-family="Geist" font-size="26.67" font-weight="700" letter-spacing="-2.13" xml:space="preserve">HY</text>
+<text x="549.67" y="70.37" fill="rgb(131, 153, 88)" font-family="Geist" font-size="26.67" font-weight="700" letter-spacing="-2.13" xml:space="preserve">／</text>
+<text x="640.61" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">Projects</text>
+<text x="710.67" y="67.06" fill="rgb(209, 217, 172)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">02</text>
+<text x="761.75" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">About</text>
+<text x="844.56" y="66.79" fill="rgb(247, 244, 213)" font-family="Geist" font-size="17" font-weight="500" letter-spacing="0" xml:space="preserve">Contact</text>
+<text x="912.25" y="67.06" fill="rgb(209, 217, 172)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">↗</text></g>
+<g id="project-view"><text x="72" y="192.90" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="20" font-weight="400" letter-spacing="0" xml:space="preserve">← 프로젝트 목록으로</text>
+<rect x="72" y="260" width="255.23" height="37" rx="18.50" fill="rgba(10, 51, 35, 0.06)"/>
+<text x="84" y="284.42" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="2.08" xml:space="preserve">02 · CHURN PREDICTION</text>
+<text x="72" y="383.88" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="60.48" font-weight="400" letter-spacing="-2.12" xml:space="preserve">CEO</text>
+<text x="72" y="475.47" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">고객 이탈 예측에서 놓치는 고객과 오탐 비용을 비교하고, 판단 기준을</text>
+<text x="72" y="530.46" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">조정했습니다.</text>
+<rect x="72" y="579.94" width="82.94" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="87" y="604.36" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">Python</text>
+<rect x="164.94" y="579.94" width="94.98" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="179.94" y="604.36" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">XGBoost</text>
+<rect x="269.92" y="579.94" width="85.44" height="37" rx="18.50" fill="rgb(227, 231, 201)"/>
+<text x="284.92" y="604.36" fill="rgb(10, 51, 35)" font-family="Geist" font-size="16" font-weight="500" letter-spacing="0" xml:space="preserve">Optuna</text>
+<line x1="72" y1="656.94" x2="1368" y2="656.94" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/><line x1="72" y1="816.91" x2="1368" y2="816.91" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="72" y="704.12" fill="rgb(10, 51, 35)" font-family="Geist" font-size="14" font-weight="500" letter-spacing="1.40" xml:space="preserve">MY</text>
+<text x="72" y="722.12" fill="rgb(10, 51, 35)" font-family="Geist" font-size="14" font-weight="500" letter-spacing="1.40" xml:space="preserve">CONTRIBUTION</text>
+<text x="232" y="720.77" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">국내 앱 리뷰 수집, 개인 EDA·전처리·모델링·임계값 실험. 최종 서비스에는 팀원</text>
+<text x="232" y="775.76" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">pipeline이 연결됐습니다.</text>
+<text x="72" y="957.09" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">01 / 해결할 문제</text>
+<text x="72" y="1043.97" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">이탈 고객 비율이 낮아 전체 정확도만 보면 놓치는 고객이 가려졌습니다. 공개 정형 데이터에</text>
+<text x="72" y="1098.96" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">국내 사용자의 불편이 충분히 담겨 있지 않은 점도 문제였습니다.</text>
+<text x="72" y="1255.29" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">02 / 판단의 근거와 선택</text>
+<rect x="72" y="1303.34" width="1296" height="283.47" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="1353.39" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 01</text>
+<text x="107" y="1414.91" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">리뷰와 학습 데이터를 목적에 맞게 구분</text>
+<text x="107" y="1480.68" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">국내 앱 리뷰 388,918건을 수집해 이탈 신호를 살폈습니다. 모델 학습에는 항목이 정리된</text>
+<text x="107" y="1535.66" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">5,630행×20항목의 공개 데이터를 사용했습니다.</text>
+<rect x="72" y="1621.81" width="1296" height="283.47" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="1671.86" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 02</text>
+<text x="107" y="1733.38" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">임계값을 별도로 조정</text>
+<text x="107" y="1799.15" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">개인 XGBoost 실험에서 검증셋 F1을 기준으로 임계값 0.32를 선택했습니다. 이탈 고객을</text>
+<text x="107" y="1854.13" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">놓치는 비용까지 실제로 최적화한 실험은 아니므로, 재현율과 오탐을 함께 보여줍니다.</text>
+<rect x="72" y="1940.28" width="1296" height="283.47" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="1990.33" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DECISION 03</text>
+<text x="107" y="2051.85" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">성공 수치 옆에 오탐도 공개</text>
+<text x="107" y="2117.61" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">이탈 189명 중 175명을 탐지했고 14명을 놓쳤습니다. 잔류 고객 45명에 대한 오탐도</text>
+<text x="107" y="2172.60" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">함께 기록해, 재현율을 높이는 데 따른 비용을 설명했습니다.</text>
+<text x="72" y="2363.93" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">03 / 구현 흐름</text>
+<rect x="72" y="2411.98" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="97" y="2464.23" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">공개 정형 데이</text>
+<text x="97" y="2501.73" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">터</text>
+<text x="295.53" y="2486.82" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="343.86" y="2411.98" width="208.55" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="368.86" y="2464.23" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">개인 EDA · 전</text>
+<text x="368.86" y="2501.73" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">처리</text>
+<text x="567.41" y="2486.82" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="615.73" y="2411.98" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="640.73" y="2464.23" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">XGBoost ·</text>
+<text x="640.73" y="2501.73" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">Optuna</text>
+<text x="839.27" y="2486.82" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="887.59" y="2411.98" width="208.55" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="912.59" y="2464.23" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">임계값 0.32</text>
+<text x="1111.14" y="2486.82" fill="rgb(131, 153, 88)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">→</text>
+<rect x="1159.47" y="2411.98" width="208.53" height="125" rx="20" fill="rgb(10, 51, 35)"/>
+<text x="1184.47" y="2464.23" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">혼동행렬 · 비</text>
+<text x="1184.47" y="2501.73" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="25" font-weight="400" letter-spacing="0" xml:space="preserve">용 비교</text>
+<text x="72" y="2550.55" fill="rgb(97, 112, 82)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">담당 기능 중심으로 간소화한 흐름입니다. 전체 서비스 아키텍처와는 범위를 구분합니다.</text>
+<text x="72" y="2696.88" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">04 / 결과와 검증</text>
+<rect x="72" y="2744.94" width="1296" height="700.89" rx="30" fill="rgb(220, 225, 189)"/>
+<rect x="80" y="2752.94" width="1280" height="684.89" rx="23" fill="rgb(255, 254, 240)"/>
+<text x="118" y="2828.50" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">이탈 고객 189명에 대한 결과</text>
+<text x="118" y="2912.07" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="23.33" font-weight="400" letter-spacing="0" xml:space="preserve">탐지한 이탈 고객</text>
+<text x="1214.09" y="2909.24" fill="rgb(16, 86, 102)" font-family="Geist" font-size="40" font-weight="600" letter-spacing="0" xml:space="preserve">175 명</text>
+<rect x="118" y="2932.44" width="1204" height="25" rx="6" fill="rgb(229, 232, 208)"/>
+<rect x="118" y="2932.44" width="1204" height="25" rx="6" fill="rgb(131, 153, 88)"/>
+<text x="118" y="3029.07" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="23.33" font-weight="400" letter-spacing="0" xml:space="preserve">놓친 이탈 고객</text>
+<text x="1235.97" y="3026.24" fill="rgb(16, 86, 102)" font-family="Geist" font-size="40" font-weight="600" letter-spacing="0" xml:space="preserve">14 명</text>
+<rect x="118" y="3049.44" width="1204" height="25" rx="6" fill="rgb(229, 232, 208)"/>
+<rect x="118" y="3049.44" width="96.31" height="25" rx="6" fill="rgb(10, 51, 35)"/>
+<text x="118" y="3126.95" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">개인 실험 · 평가 1,126명 · 임계값 0.32. 잔류 고객 중 오탐 45명, 정상 판정 892명.</text>
+<text x="118" y="3175.67" fill="rgb(97, 112, 82)" font-family="Geist" font-size="12.33" font-weight="500" letter-spacing="0" xml:space="preserve">비교 수치</text>
+<line x1="118" y1="3263.33" x2="819.81" y2="3263.33" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="130" y="3237.34" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="600" letter-spacing="0" xml:space="preserve">비교 항목</text>
+<line x1="819.81" y1="3263.33" x2="1322" y2="3263.33" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1208.34" y="3237.34" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="600" letter-spacing="0" xml:space="preserve">측정값 (명)</text>
+<line x1="118" y1="3331.33" x2="819.81" y2="3331.33" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="130" y="3305.34" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">탐지한 이탈 고객</text>
+<line x1="819.81" y1="3331.33" x2="1322" y2="3331.33" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1273.94" y="3305.34" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">175</text>
+<line x1="118" y1="3399.33" x2="819.81" y2="3399.33" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="130" y="3373.34" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">놓친 이탈 고객</text>
+<line x1="819.81" y1="3399.33" x2="1322" y2="3399.33" stroke="rgba(131, 153, 88, 0.44)" stroke-width="1"/>
+<text x="1285.95" y="3373.34" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="21.67" font-weight="400" letter-spacing="0" xml:space="preserve">14</text>
+<text x="72" y="3484.66" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">앱 리뷰 388,918건 수집. 개인 평가 1,126명에서 Recall 92.59%, Precision 79.55%, ROC-</text>
+<text x="72" y="3539.65" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">AUC 0.9746을 기록했습니다.</text>
+<rect x="72" y="3589.13" width="1296" height="228.48" rx="25" fill="rgb(238, 237, 219)"/>
+<text x="107" y="3639.18" fill="rgb(101, 125, 67)" font-family="Geist" font-size="15" font-weight="500" letter-spacing="0" xml:space="preserve">DATA COLLECTION</text>
+<text x="107" y="3700.69" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="36.67" font-weight="700" letter-spacing="-1.65" xml:space="preserve">388,918건</text>
+<text x="107" y="3766.46" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">국내 앱 리뷰 수집 · 국내 이탈 신호 분석에 활용</text>
+<text x="72" y="3957.79" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">05 / 한계와 다음 개선</text>
+<text x="72" y="4044.68" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">개인 분석 실험 수치입니다. 중복 행, 분할 전 결측치 대치, test가 모델 선택에 관여한 절차</text>
+<text x="72" y="4099.66" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">때문에 일반화 성능은 별도 검증이 필요합니다.</text>
+<text x="72" y="4187.97" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">중복 제거와 데이터 분할을 먼저 수행하고 전처리를 학습 구간 안에서 맞추겠습니다. 모델·</text>
+<text x="72" y="4242.96" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="33.33" font-weight="400" letter-spacing="0" xml:space="preserve">임계값 선택 이후 독립 평가셋으로 성능을 다시 확인하겠습니다.</text>
+<text x="72" y="4399.29" fill="rgb(10, 51, 35)" font-family="GangwonEduPower" font-size="51.84" font-weight="400" letter-spacing="-1.81" xml:space="preserve">코드와 평가 근거</text>
+<rect x="72" y="4447.34" width="195.27" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="95" y="4483.75" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">프로젝트 저장소 ↗</text>
+<rect x="283.27" y="4447.34" width="217.64" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="306.27" y="4483.75" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">개인 모델링 노트북 ↗</text>
+<rect x="516.91" y="4447.34" width="201.06" height="59" rx="29.50" fill="rgb(227, 231, 201)"/>
+<text x="539.91" y="4483.75" fill="rgb(10, 51, 35)" font-family="Source Han Sans KR VF" font-size="18.67" font-weight="400" letter-spacing="0" xml:space="preserve">개인 EDA 노트북 ↗</text>
+<rect x="72" y="4586.34" width="1296" height="120" rx="25" fill="rgb(10, 51, 35)"/>
+<text x="110" y="4657.44" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="30" font-weight="400" letter-spacing="0" xml:space="preserve">대표 프로젝트 · COZY</text>
+<text x="1300" y="4657.44" fill="rgb(247, 244, 213)" font-family="Source Han Sans KR VF" font-size="30" font-weight="400" letter-spacing="0" xml:space="preserve">↗</text></g></svg>

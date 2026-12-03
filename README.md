@@ -16,7 +16,6 @@ python3 -m http.server 8765 --bind 127.0.0.1
 - `projects.js`: 프로젝트 설명·성과·차트 데이터·근거 링크
 - `app.js`: 카드, hash 주소 기반 상세 이동, 차트 및 접근 가능한 표
 - `assets/sources.json`: 실제 화면과 원본 도식 출처
-- `assets/resume.pdf`: 기존 2026-08-28 이력서 원본
 
 상세 주소는 `#project/cozy`, `#project/agent`, `#project/churn`, `#project/parking`입니다. 링크 공유, 새로고침, 브라우저 뒤로가기를 지원합니다.
 
